@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{background:#0d1117;color:#e6edf3}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:4px;border:1px solid #30363d;border-radius:6px;padding:3px 10px;background:#161b22;font-size:13px;cursor:pointer}
+.btn:disabled{opacity:.4}
+.print{display:none}
+@page{size:1280px 720px;margin:0}
+@media print{.app{display:none!important}.print{display:block}.print .slide{break-after:page}}
